@@ -34,7 +34,7 @@ Backed by **[2C Labs](https://www.2clabs.tech/)** - Creation Company
 
 <!-- <a href="https://www.devdisplay.org/"><img src="./public/assets/DevDisplayLOGO/NameTagline.png" width="300px" /></a><br> -->
 
-<a href="https://www.devdisplay.org/"><img src="./public/DDColorLOGO.png" width="500px" /></a><br>
+<a href="https://devdisplay.2clabs.tech/"><img src="./public/DDColorLOGO.png" width="500px" /></a><br>
 
 `Global Open Source Platform for Developers to Showcase Their Skills Through Open Source.`<br>
 
